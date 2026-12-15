@@ -23,8 +23,8 @@ export const invitation = {
   },
   event: {
     // Set an ISO date with timezone, for example "2027-02-14T18:00:00+05:30".
-    date: "2027-01-03T00:00:00+05:30",
-    time: null,
+    date: "2027-01-03T16:00:00+05:30",
+    time: "4:00 PM – 9:00 PM",
     venue: "Arimpur Community Hall",
     address: "Arimpur, Thrissur, Kerala",
     directionsUrl:
