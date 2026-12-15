@@ -1,5 +1,8 @@
-const image = (id, width = 1000) =>
-  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=82`;
+const publicImage = (filename) => encodeURI(`/${filename}`);
+
+const bridePortrait = publicImage("B12343 Aneesha copy (1).jpg");
+const groomPortrait = publicImage("WhatsApp Image 2026-11-21 at 17.11.23.jpeg");
+const couplePortrait = publicImage("WhatsApp Image 2026-11-20 at 22.28.55.jpeg");
 
 export const invitation = {
   bride: {
@@ -7,16 +10,16 @@ export const invitation = {
     fullName: "Aneesha",
     father: "Mr. K V Balan",
     mother: "Mrs. Chandrika Balan",
-    portrait: image("photo-1534528741775-53994a69daeb", 1000),
-    portraitAlt: "A portrait of the bride",
+    portrait: bridePortrait,
+    portraitAlt: "A studio portrait of Aneesha",
   },
   groom: {
     name: "Agesh",
     fullName: "Agesh",
     father: "Mr. Soman K K",
     mother: "Late Mrs. Padmavathy Soman",
-    portrait: image("photo-1500648767791-00dcc994a43e", 1000),
-    portraitAlt: "A portrait of the groom",
+    portrait: groomPortrait,
+    portraitAlt: "A studio portrait of Agesh",
   },
   event: {
     // Set an ISO date with timezone, for example "2027-02-14T18:00:00+05:30".
@@ -29,27 +32,12 @@ export const invitation = {
     mapEmbedUrl:
       "https://www.google.com/maps?q=10.469061802298278%2C76.22903713865534&output=embed",
   },
-  heroImage: image("photo-1519741497674-611481863552", 2000),
+  heroImage: couplePortrait,
   gallery: [
     {
-      src: image("photo-1532712938310-34cb3982ef74", 1200),
-      alt: "An intimate wedding celebration",
-      className: "gallery-tall",
-    },
-    {
-      src: image("photo-1523438885200-e635ba2c371e", 1000),
-      alt: "A couple sharing a joyful moment",
+      src: couplePortrait,
+      alt: "Agesh and Aneesha sharing a joyful moment",
       className: "",
-    },
-    {
-      src: image("photo-1511285560929-80b456fea0bc", 1000),
-      alt: "A beautiful wedding day",
-      className: "",
-    },
-    {
-      src: image("photo-1583939003579-730e3918a45a", 1200),
-      alt: "A romantic portrait of a couple",
-      className: "gallery-wide",
     },
   ],
   // Replace these URLs with local files in public/, such as "/images/bride.jpg".
