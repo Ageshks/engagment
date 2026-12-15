@@ -23,7 +23,7 @@ export const invitation = {
   },
   event: {
     // Set an ISO date with timezone, for example "2027-02-14T18:00:00+05:30".
-    date: null,
+    date: "2027-01-03T00:00:00+05:30",
     time: null,
     venue: "Kunnathuvalappil Plaza",
     address: "Aanakallu, Thrissur, Kerala",
