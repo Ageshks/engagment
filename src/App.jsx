@@ -188,7 +188,7 @@ function App() {
     {
       src: invitation.bride.portrait,
       alt: invitation.bride.portraitAlt,
-      className: "gallery-tall",
+      className: "",
     },
     {
       src: invitation.groom.portrait,

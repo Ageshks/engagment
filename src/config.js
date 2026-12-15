@@ -2,7 +2,7 @@ const publicImage = (filename) => encodeURI(`/${filename}`);
 
 const bridePortrait = publicImage("B12343 Aneesha copy (1).jpg");
 const groomPortrait = publicImage("WhatsApp Image 2026-11-21 at 17.11.23.jpeg");
-const couplePortrait = publicImage("WhatsApp Image 2026-11-20 at 22.28.55.jpeg");
+const heroPortrait = publicImage("prewedding-DSC09168.jpg");
 
 export const invitation = {
   bride: {
@@ -32,12 +32,23 @@ export const invitation = {
     mapEmbedUrl:
       "https://www.google.com/maps?q=10.469061802298278%2C76.22903713865534&output=embed",
   },
-  heroImage: couplePortrait,
+  heroImage: heroPortrait,
   gallery: [
     {
-      src: couplePortrait,
-      alt: "Agesh and Aneesha sharing a joyful moment",
-      className: "",
+      src: publicImage("prewedding-DSC07741.jpg"),
+      alt: "Agesh and Aneesha standing together in the garden",
+    },
+    {
+      src: publicImage("prewedding-DSC07915.jpg"),
+      alt: "Agesh and Aneesha sharing a playful moment",
+    },
+    {
+      src: publicImage("prewedding-DSC08067.jpg"),
+      alt: "Aneesha and Agesh sharing a tender moment",
+    },
+    {
+      src: publicImage("prewedding-DSC09440.jpg"),
+      alt: "Aneesha in a traditional pre-wedding portrait",
     },
   ],
   // Replace these URLs with local files in public/, such as "/images/bride.jpg".
