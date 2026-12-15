@@ -25,12 +25,12 @@ export const invitation = {
     // Set an ISO date with timezone, for example "2027-02-14T18:00:00+05:30".
     date: "2027-01-03T00:00:00+05:30",
     time: null,
-    venue: "Kunnathuvalappil Plaza",
-    address: "Aanakallu, Thrissur, Kerala",
+    venue: "Arimpur Community Hall",
+    address: "Arimpur, Thrissur, Kerala",
     directionsUrl:
-      "https://www.google.com/maps/dir/?api=1&destination=10.469061802298278%2C76.22903713865534",
+      "https://www.google.com/maps/dir/?api=1&destination=10.4974088%2C76.145953",
     mapEmbedUrl:
-      "https://www.google.com/maps?q=10.469061802298278%2C76.22903713865534&output=embed",
+      "https://www.google.com/maps?q=10.4974088%2C76.145953&output=embed",
   },
   heroImage: couplePortrait,
   gallery: [
