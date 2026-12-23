@@ -47,10 +47,6 @@ export const invitation = {
       alt: "Aneesha and Agesh sharing a tender moment",
     },
     {
-      src: publicImage("prewedding-DSC09440.jpg"),
-      alt: "Aneesha in a traditional pre-wedding portrait",
-    },
-    {
       src: publicImage("prewedding-DSC09168.jpg"),
       alt: "Agesh and Aneesha together at the garden pavilion",
       className: "gallery-wide",
