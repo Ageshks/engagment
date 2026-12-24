@@ -3,6 +3,52 @@ const publicImage = (filename) => encodeURI(`/${filename}`);
 const bridePortrait = publicImage("B12343 Aneesha copy (1).jpg");
 const groomPortrait = publicImage("WhatsApp Image 2026-11-21 at 17.11.23.jpeg");
 const couplePortrait = publicImage("WhatsApp Image 2026-11-20 at 22.28.55.jpeg");
+const preWeddingPhotos = [
+  "DSC07706.jpg",
+  "DSC07714.jpg",
+  "DSC07729.jpg",
+  "DSC07741.jpg",
+  "DSC07753.jpg",
+  "DSC07757.jpg",
+  "DSC07763.jpg",
+  "DSC07770.jpg",
+  "DSC07784.jpg",
+  "DSC07788.jpg",
+  "DSC07797.jpg",
+  "DSC07806.jpg",
+  "DSC07915.jpg",
+  "DSC07920.jpg",
+  "DSC07938.jpg",
+  "DSC07978.jpg",
+  "DSC08001.jpg",
+  "DSC08043.jpg",
+  "DSC08067.jpg",
+  "DSC08093.jpg",
+  "DSC08135.jpg",
+  "DSC08144.jpg",
+  "DSC08179.jpg",
+  "DSC08368.jpg",
+  "DSC08436.jpg",
+  "DSC08451.jpg",
+  "DSC08472.jpg",
+  "DSC08546.jpg",
+  "DSC08756.jpg",
+  "DSC08926.jpg",
+  "DSC08959.jpg",
+  "DSC08961.jpg",
+  "DSC08999.jpg",
+  "DSC09009.jpg",
+  "DSC09033.jpg",
+  "DSC09121.jpg",
+  "DSC09145.jpg",
+  "DSC09168.jpg",
+  "DSC09182.jpg",
+  "DSC09198.jpg",
+  "DSC09207.jpg",
+  "DSC09214.jpg",
+  "DSC09290.jpg",
+  "DSC09405.jpg",
+];
 
 export const invitation = {
   bride: {
@@ -35,22 +81,15 @@ export const invitation = {
   heroImage: couplePortrait,
   gallery: [
     {
-      src: publicImage("prewedding-DSC07741.jpg"),
-      alt: "Agesh and Aneesha standing together in the garden",
+      src: couplePortrait,
+      alt: "Agesh and Aneesha sharing a joyful moment",
     },
-    {
-      src: publicImage("prewedding-DSC07915.jpg"),
-      alt: "Agesh and Aneesha sharing a playful moment",
-    },
-    {
-      src: publicImage("prewedding-DSC08067.jpg"),
-      alt: "Aneesha and Agesh sharing a tender moment",
-    },
-    {
-      src: publicImage("prewedding-DSC09168.jpg"),
-      alt: "Agesh and Aneesha together at the garden pavilion",
-      className: "gallery-wide",
-    },
+    ...preWeddingPhotos.map((filename, index) => ({
+      src: publicImage(`gallery/${filename}`),
+      alt: `Pre-wedding photo ${filename.replace(".jpg", "")} of Agesh and Aneesha`,
+      className:
+        index % 11 === 0 ? "gallery-tall" : index % 7 === 0 ? "gallery-wide" : "",
+    })),
   ],
   // Replace these URLs with local files in public/, such as "/images/bride.jpg".
   // Add a music file under public/ and set this to "/music.mp3" to show the player.
